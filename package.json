@@ -1,0 +1,17 @@
+{
+  "name": "lptq-msm",
+  "private": true,
+  "description": "SuperApp LPTQ Mutiara Shirotol Mustaqim",
+  "scripts": {
+    "build": "node tools/build.js",
+    "dist": "node tools/dist.js",
+    "sim": "node tools/sim/server.js",
+    "test": "node --test --test-concurrency=1 tests/*.test.js"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "playwright": "1.63.0",
+    "react-icons": "5.7.0",
+    "tailwindcss": "4.3.3"
+  }
+}
